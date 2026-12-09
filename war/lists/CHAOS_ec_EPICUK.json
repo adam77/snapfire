@@ -87,6 +87,8 @@
 	  {"max": 1, "from": [63,67,68], "appliesTo": [501,502,503,506]}, 
 	  {"max": 1, "from": [57,69,70], "appliesTo": [501,502,503,509]}, 
 	  {"max": 1, "from": [60], "appliesTo": [501,502,503]},
+	   {"max": 3, "from": [62], "appliesTo": [501,502]},
+	   {"max": 6, "from": [58], "appliesTo": [501,502]},
 	  {"max": 1, "from": [84], "appliesTo": [503]},
     {"max": 1, "from": [56], "appliesTo": [501,502,551,503,508]},
     {"max": 1, "from": [52], "appliesTo": [501,502,503]},
